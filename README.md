@@ -27,16 +27,17 @@ This documentation is designed to help users perform the following tasks:
 - Identify overdue tasks and prioritize outstanding assignments.
 - Maintain accurate and consistent task records.
 
- ## Documentation Guide
+## Documentation Guide
 
-The following documents are planned for this repository:
+The following documents are available in this repository:
 
-- [Getting Started](getting-started.md) — Introduction to the task tracker, its terminology, and primary components.
-- [Managing Tasks](managing-tasks.md) — Procedures for creating, assigning, and updating customer support tasks.
-- [Sorting and Filtering](sorting-and-filtering.md) — Instructions for organizing, filtering, and prioritizing tasks.
-- [Troubleshooting](troubleshooting.md) — Common problems and recommended solutions.
-- [Documentation Style Guide](style-guide.md) — Standards for terminology, formatting, structure, and consistency.
+- [Getting Started](docs/getting-started.md) — Introduction to the task tracker, its terminology, and primary components.
+- [Managing Tasks](docs/managing-tasks.md) — Procedures for creating, assigning, and updating customer support tasks.
+- [Sorting and Filtering](docs/sorting-filtering.md) — Instructions for organizing, filtering, and prioritizing tasks.
+- [Troubleshooting](docs/troubleshooting.md) — Common problems and recommended solutions.
+- [Documentation Style Guide](docs/style-guide.md) — Standards for terminology, formatting, structure, and consistency.
 - [Change Log](CHANGELOG.md) — A chronological record of documentation revisions and improvements.
+
 
 ## Tools and Technologies
 
