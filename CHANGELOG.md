@@ -53,22 +53,25 @@ The documentation repository is currently undergoing initial development and qua
 - Corrected relative file paths for five documentation hyperlinks in the README.
 - Corrected the filename reference for the Sorting and Filtering documentation.
 - Resolved navigation errors that prevented users from accessing documentation directly from the README.
+- Corrected an incorrect filename reference in the Sorting and Filtering hyperlink within the Getting Started documentation, identified during post-merge validation.
 
 ### Quality Assurance
 
-- Conducted manual hyperlink validation across all seven documentation files.
-- Verified 29 primary navigation hyperlinks and six embedded hyperlinks.
-- Achieved a 100% pass rate across all 35 tested hyperlinks following the initial corrections.
-- Confirmed that no additional hyperlink defects were identified during testing.
-- Performed hyperlink corrections and validation within the `documentation-fixes` branch to preserve the integrity of the main branch.
+- Conducted an initial manual hyperlink validation across all seven documentation files.
+- Initially recorded successful validation of 29 primary navigation hyperlinks and six embedded hyperlinks.
+- Identified an overlooked hyperlink defect during post-merge validation of the `main` branch, invalidating the previously reported 100% pass rate.
+- Created the `hyperlink-regression-fixes` branch to investigate and resolve the newly identified defect.
+- Inspected all seven Markdown files for occurrences of the incorrect filename reference and identified one occurrence in the Getting Started documentation.
+- Corrected the defective hyperlink and successfully validated its functionality in the committed document on the maintenance branch.
+- Pending final merge and comprehensive post-merge hyperlink validation.
 
 ### Planned Improvements
 
+- Create and review a second pull request documenting the additional hyperlink correction and revised quality assurance results.
+- Merge the documentation maintenance revisions into the main branch.
+- Conduct comprehensive post-merge hyperlink validation across all seven Markdown files.
 - Review documentation for terminology, formatting, and stylistic consistency.
 - Conduct additional documentation quality assurance reviews.
-- Create and review a pull request for the documentation maintenance revisions.
-- Merge approved documentation revisions into the main branch.
-- Verify documentation functionality following the merge.
 - Publish the documentation using GitHub Pages.
 - Establish an initial versioned documentation release.
 

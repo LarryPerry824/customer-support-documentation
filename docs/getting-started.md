@@ -97,7 +97,7 @@ Consistent application of these practices helps employees and supervisors monito
 After becoming familiar with the purpose, terminology, and primary components of the customer support task tracker, consult the following guides for additional instructions:
 
 - [Managing Tasks](managing-tasks.md) — Learn how to create, assign, and update customer support tasks.
-- [Sorting and Filtering](sorting-and-filtering.md) — Learn how to organize, filter, and prioritize task records.
+- [Sorting and Filtering](sorting-filtering.md) – Learn how to organize, filter, and prioritize task records.
 - [Troubleshooting](troubleshooting.md) — Identify common problems and recommended solutions.
 
 [Return to Documentation Home](../README.md)
