@@ -46,19 +46,31 @@ The documentation repository is currently undergoing initial development and qua
 
 - Adapted instructional content originally developed for a Moodle employee onboarding course into task-focused technical documentation.
 - Organized technical documentation into separate Markdown files to support navigation, readability, and maintainability.
+- Updated the README Documentation Guide introduction to reflect the availability of completed documentation.
 
-## Planned Improvements
+### Fixed
 
-The following activities are planned before the initial documentation release:
+- Corrected relative file paths for five documentation hyperlinks in the README.
+- Corrected the filename reference for the Sorting and Filtering documentation.
+- Resolved navigation errors that prevented users from accessing documentation directly from the README.
 
-- Correct repository home page hyperlink destinations.
-- Validate internal documentation hyperlinks.
-- Review documentation for terminology and formatting consistency.
-- Conduct a repository-wide quality assurance review.
-- Practice branch-based documentation revisions.
-- Use a pull request to review and merge proposed changes.
-- Configure and evaluate GitHub Pages publication.
-- Establish an initial documentation release version.
+### Quality Assurance
+
+- Conducted manual hyperlink validation across all seven documentation files.
+- Verified 29 primary navigation hyperlinks and six embedded hyperlinks.
+- Achieved a 100% pass rate across all 35 tested hyperlinks following the initial corrections.
+- Confirmed that no additional hyperlink defects were identified during testing.
+- Performed hyperlink corrections and validation within the `documentation-fixes` branch to preserve the integrity of the main branch.
+
+### Planned Improvements
+
+- Review documentation for terminology, formatting, and stylistic consistency.
+- Conduct additional documentation quality assurance reviews.
+- Create and review a pull request for the documentation maintenance revisions.
+- Merge approved documentation revisions into the main branch.
+- Verify documentation functionality following the merge.
+- Publish the documentation using GitHub Pages.
+- Establish an initial versioned documentation release.
 
 ## Change Log Maintenance
 
