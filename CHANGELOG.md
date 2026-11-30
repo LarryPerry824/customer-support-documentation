@@ -47,6 +47,9 @@ The documentation repository is currently undergoing initial development and qua
 - Adapted instructional content originally developed for a Moodle employee onboarding course into task-focused technical documentation.
 - Organized technical documentation into separate Markdown files to support navigation, readability, and maintainability.
 - Updated the README Documentation Guide introduction to reflect the availability of completed documentation.
+- Refined procedural instructions to improve clarity, precision, and consistency across the documentation.
+- Expanded the Documentation Style Guide to establish explicit capitalization and formatting standards for interface labels and status values.
+- Strengthened hyperlink validation standards and updated the Documentation Quality Assurance Checklist to reflect the revised editorial requirements.
 
 ### Fixed
 
@@ -54,6 +57,8 @@ The documentation repository is currently undergoing initial development and qua
 - Corrected the filename reference for the Sorting and Filtering documentation.
 - Resolved navigation errors that prevented users from accessing documentation directly from the README.
 - Corrected an incorrect filename reference in the Sorting and Filtering hyperlink within the Getting Started documentation, identified during post-merge validation.
+- Corrected inconsistent capitalization and formatting of interface labels and status values throughout the documentation.
+- Corrected imprecise procedural wording to clarify the actions users are expected to perform.
 
 ### Quality Assurance
 
@@ -66,14 +71,16 @@ The documentation repository is currently undergoing initial development and qua
 - Reviewed and merged the hyperlink correction and revised quality assurance documentation through pull request #2.
 - Verified all six Documentation Guide hyperlinks in the README, confirming correct destination filenames, branch references, and successful page rendering.
 - Conducted an additional independent manual hyperlink review on the `main` branch, with no further broken hyperlinks identified.
-- Pending final editorial review and validation of the published documentation.
+- Conducted a pre-publication editorial review to evaluate terminology, capitalization, formatting, procedural clarity, and structural consistency.
+- Identified and corrected inconsistencies in interface label formatting and procedural wording.
+- Revised the Documentation Style Guide and Documentation Quality Assurance Checklist to address findings from the editorial review.
+- Pending final review and merge of the pre-publication revisions, post-merge hyperlink validation, and validation of the published documentation.
 
 ### Planned Improvements
 
-- Review documentation for terminology, formatting, and stylistic consistency.
-- Implement any necessary editorial and formatting corrections.
 - Create and review a third pull request documenting pre-publication revisions.
 - Merge the reviewed documentation revisions into the `main` branch.
+- Conduct post-merge hyperlink validation to confirm functionality and correct destinations.
 - Publish the documentation using GitHub Pages.
 - Validate hyperlink functionality, content rendering, and navigation within the published documentation.
 - Establish an initial versioned documentation release.
