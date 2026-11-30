@@ -43,6 +43,8 @@ Use consistent terminology throughout the documentation. Avoid substituting syno
 
 When referring to interface elements, use the terminology displayed within the applicable interface or established within the project specification.
 
+Capitalize and bold field names and status values when referring to designated interface elements or selectable values, such as **Assigned To**, **Due Date**, and **In Progress**. Use lowercase when referring to these concepts generically rather than as specific interface labels or values.
+
 ## Document Structure
 
 Procedural documentation should incorporate the following elements when appropriate:
@@ -150,7 +152,7 @@ The task record displays the updated status, accurately reflecting the current p
 - Use relative file paths for internal documentation links.
 - Ensure that filenames and directory paths match their intended destinations.
 - Provide links to related documentation when appropriate.
-- Verify hyperlinks before publishing documentation.
+- Verify hyperlinks before publication and after merging documentation changes. Confirm that each hyperlink opens its intended destination.
 - Correct broken or outdated links during documentation maintenance.
 
 ### Relative Path Examples
@@ -224,11 +226,11 @@ Before publishing new or revised documentation, verify the following:
 - [ ] The document has a clearly defined purpose.
 - [ ] The content addresses the intended audience.
 - [ ] Technical information is accurate within the project scope.
-- [ ] Terminology is consistent.
+- [ ] Terminology, capitalization, and interface label formatting are consistent.
 - [ ] Procedural steps are logically sequenced.
 - [ ] Prerequisites and expected results are provided when appropriate.
 - [ ] Markdown formatting renders correctly.
-- [ ] Internal and external hyperlinks function correctly.
+- [ ] Internal and external hyperlinks function correctly and open their intended destinations.
 - [ ] Accessibility and usability requirements have been considered.
 - [ ] Spelling, grammar, and punctuation have been reviewed.
 - [ ] Confidential or sensitive information has been excluded.
