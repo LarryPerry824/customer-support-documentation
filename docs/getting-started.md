@@ -29,8 +29,8 @@ The following table describes the primary fields used in the task tracker.
 | Task | Identifies the work or activity that needs to be completed. |
 | Status | Indicates the current stage of task completion. |
 | Priority | Indicates the relative urgency or importance of a task. |
-| Assigned to | Identifies the employee responsible for completing the task. |
-| Due date | Specifies the date by which the task should be completed. |
+| Assigned To | Identifies the employee responsible for completing the task. |
+| Due Date | Specifies the date by which the task should be completed. |
 
 Understanding these fields helps ensure that task information is entered, interpreted, and maintained consistently.
 
@@ -50,7 +50,7 @@ Task status indicates the current stage of an assignment.
 
 ### Task Priority
 
-Task priority indicates the relative urgency of an assignment.
+Task priority indicates the relative importance or urgency of an assignment.
 
 | Priority | Description |
 | --- | --- |
@@ -64,7 +64,7 @@ Update task statuses and priorities as workplace conditions change to maintain a
 
 The following example illustrates how task information is organized within the customer support task tracker.
 
-| Task | Status | Priority | Assigned to | Due date |
+| Task | Status | Priority | Assigned To | Due Date |
 | --- | --- | --- | --- | --- |
 | Respond to customer billing inquiry | In Progress | High | Jordan Smith | 2026-12-04 |
 
