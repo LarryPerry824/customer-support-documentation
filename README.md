@@ -48,13 +48,13 @@ The following tools and technologies support the development of this documentati
 - **Markdown** — Structured technical content authoring using `.md` files.
 - **Moodle LMS** — Source environment for the original instructional materials.
 
-GitHub Pages is planned for the publication of a web-based documentation site.
+- **GitHub Pages** — Web-based documentation publishing and public access to the technical documentation.
 
 ## Version Control and Maintenance
 
 This project uses GitHub's version control capabilities to track documentation changes and maintain a revision history.
 
-The documentation maintenance workflow will incorporate the following practices:
+The documentation maintenance workflow incorporates the following practices:
 
 - Use descriptive commit messages to identify and summarize documentation changes.
 - Create branches to develop and revise content without modifying the main branch directly.
@@ -78,7 +78,7 @@ The project is intended to demonstrate the following professional capabilities:
 - Documentation review and quality assurance
 - Web-based documentation publishing
 
-**Project Status:** In development.
+**Project Status:** Published via GitHub Pages; preparing for the initial versioned release (v1.0.0).
 
   
 
