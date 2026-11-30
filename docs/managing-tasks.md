@@ -31,8 +31,8 @@ Create a new task record when a customer support activity requires tracking, ass
 4. Enter a clear, concise description of the required activity in the **Task** field.
 5. Set the **Status** field to **Not Started** if work has not yet begun.
 6. Select the appropriate priority level in the **Priority** field.
-7. Enter the name of the responsible employee in the **Assigned to** field.
-8. Enter the expected completion date in the **Due date** field.
+7. Enter the name of the responsible employee in the **Assigned To** field.
+8. Enter the expected completion date in the **Due Date** field.
 9. Review the task record for accuracy and completeness.
 10. Save the changes if required by the task tracker.
 
@@ -73,8 +73,8 @@ Assign each customer support task to a specific employee to establish clear resp
 2. Locate the task record that requires assignment or reassignment.
 3. Verify that you have identified the correct task.
 4. Identify the employee who will assume responsibility for the task.
-5. Enter or update the employee's name in the **Assigned to** field.
-6. Review the **Status**, **Priority**, and **Due date** fields to determine whether additional changes are necessary.
+5. Enter or update the employee's name in the **Assigned To** field.
+6. Review the **Status**, **Priority**, and **Due Date** fields to determine whether additional changes are necessary.
 7. Save the changes if required by the task tracker.
 8. Notify the affected employees of the assignment or reassignment according to established workplace procedures.
 
@@ -84,7 +84,7 @@ The task record identifies the employee currently responsible for completing the
 
 ### Example
 
-A customer support employee is unavailable to complete an assigned task. A supervisor transfers responsibility to another employee by updating the **Assigned to** field.
+A customer support employee is unavailable to complete an assigned task. A supervisor transfers responsibility to another employee by updating the **Assigned To** field.
 
 The existing task status, priority, and due date remain unchanged unless operational requirements necessitate additional modifications.
 
@@ -99,7 +99,7 @@ Establish a realistic due date for each customer support task. Update the due da
 3. Verify that you have identified the correct task.
 4. Review the current task status, priority, and assigned employee.
 5. Determine an appropriate completion date based on operational requirements.
-6. Enter or update the date in the **Due date** field using the established date format.
+6. Enter or update the date in the **Due Date** field using the established date format.
 7. Review the updated task record for accuracy.
 8. Save the changes if required by the task tracker.
 9. Communicate deadline changes to affected employees according to established workplace procedures.
@@ -110,7 +110,7 @@ The task record displays an accurate and appropriate deadline for completing the
 
 ### Example
 
-A customer support task cannot be completed by its original due date because additional information is required from the customer. After obtaining any necessary approval, update the **Due date** field to reflect the revised deadline.
+A customer support task cannot be completed by its original due date because additional information is required from the customer. After obtaining any necessary approval, update the **Due Date** field to reflect the revised deadline.
 
 Update due dates only when necessary to reflect legitimate changes in task requirements or completion schedules.
 
