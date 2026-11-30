@@ -44,7 +44,7 @@ An employee or supervisor cannot locate an existing customer support task in the
 2. Review the active filtering criteria.
 3. Clear any applied filters to display all accessible task records.
 4. Review the current sorting order.
-5. Examine the **Task** and **Assigned to** fields for information associated with the missing assignment.
+5. Examine the **Task** and **Assigned To** fields for information associated with the missing assignment.
 6. If the task record cannot be located, verify whether the assignment was previously entered and saved.
 7. If the problem persists, contact the appropriate supervisor or technical support personnel.
 
@@ -71,7 +71,7 @@ Two or more task records appear to represent the same customer support assignmen
 
 1. Open the customer support task tracker.
 2. Locate the suspected duplicate task records.
-3. Compare the **Task**, **Status**, **Priority**, **Assigned to**, and **Due date** fields.
+3. Compare the corresponding **Task**, **Status**, **Priority**, **Assigned To**, and **Due Date** fields across the suspected duplicate records.
 4. Verify whether the records represent the same assignment or separate activities.
 5. Determine which record contains the most accurate and complete task information.
 6. Consult the appropriate supervisor to determine which record should be retained.
@@ -103,7 +103,7 @@ A customer support task record contains inaccurate, outdated, or incomplete info
 1. Open the customer support task tracker.
 2. Locate the task record containing inaccurate or incomplete information.
 3. Verify that you have identified the correct task.
-4. Review the **Task**, **Status**, **Priority**, **Assigned to**, and **Due date** fields.
+4. Examine the **Task**, **Status**, **Priority**, **Assigned To**, and **Due Date** fields.
 5. Identify the information that requires correction or completion.
 6. Verify the correct information with the responsible employee, supervisor, or other authoritative source.
 7. Update only the fields that require modification.
