@@ -28,8 +28,8 @@ Sort customer support tasks by due date to organize assignments chronologically 
 ### Procedure
 
 1. Open the customer support task tracker.
-2. Locate the **Due date** column.
-3. Access the sorting options for the **Due date** column.
+2. Locate the **Due Date** column.
+3. Access the sorting options for the **Due Date** column.
 4. Select ascending order (earliest to latest).
 5. Apply the selected sorting option.
 6. Review the displayed task records to verify that they are arranged chronologically.
@@ -101,7 +101,7 @@ Identify overdue customer support tasks by reviewing task completion statuses an
 1. Open the customer support task tracker.
 2. Locate the **Status** column.
 3. Apply a filter that excludes tasks marked **Completed**.
-4. Locate the **Due date** column.
+4. Locate the **Due Date** column.
 5. Sort the displayed task records in ascending order (earliest to latest).
 6. Compare the displayed due dates with the current date.
 7. Identify outstanding tasks with due dates that precede the current date.
