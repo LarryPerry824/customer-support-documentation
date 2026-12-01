@@ -78,7 +78,7 @@ The project is intended to demonstrate the following professional capabilities:
 - Documentation review and quality assurance
 - Web-based documentation publishing
 
-**Project Status:** Published via GitHub Pages; preparing for the initial versioned release (v1.0.0).
+**Project Status:** Published via GitHub Pages; initial versioned release (v1.0.0) completed. Ongoing documentation maintenance and incremental improvements are planned.
 
   
 
